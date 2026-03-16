@@ -1,0 +1,124 @@
+/* Float-Based Layout Exercises */
+
+/* Magazine Layout - Multi-Column Text */
+.magazine-layout {
+  margin: 2rem 0;
+  overflow: hidden; /* Clear floats */
+}
+
+.magazine-layout .main-content {
+  float: left;
+  width: 100%;
+  background-color: var(--light-color);
+  padding: 1rem;
+  margin-bottom: 1rem;
+  border-radius: var(--border-radius);
+}
+
+.magazine-layout .sidebar {
+  float: right;
+  width: 100%;
+  background-color: var(--gray-200);
+  padding: 1rem;
+  border-radius: var(--border-radius);
+}
+
+/* Wrapped Images */
+.image-wrap-demo {
+  margin: 2rem 0;
+  background-color: var(--gray-100);
+  padding: 1rem;
+  border-radius: var(--border-radius);
+}
+
+.float-left {
+  float: left;
+  margin: 0 1rem 0.5rem 0;
+  border-radius: var(--border-radius);
+}
+
+.float-right {
+  float: right;
+  margin: 0 0 0.5rem 1rem;
+  border-radius: var(--border-radius);
+}
+
+.clearfix::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+/* Responsive Sidebar/Main Content */
+.responsive-layout {
+  margin: 2rem 0;
+  overflow: hidden; /* Clear floats */
+}
+
+.responsive-layout .main-content {
+  float: left;
+  width: 100%;
+  background-color: var(--primary-color);
+  color: var(--white);
+  padding: 1rem;
+  margin-bottom: 1rem;
+  border-radius: var(--border-radius);
+}
+
+.responsive-layout .sidebar {
+  float: right;
+  width: 100%;
+  background-color: var(--secondary-color);
+  color: var(--white);
+  padding: 1rem;
+  border-radius: var(--border-radius);
+}
+
+.responsive-layout .sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.responsive-layout .sidebar li {
+  padding: 0.5rem 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* Media Queries for Floats */
+@media (min-width: 768px) {
+  .magazine-layout .main-content {
+    width: 65%;
+    margin-bottom: 0;
+  }
+
+  .magazine-layout .sidebar {
+    width: 30%;
+  }
+
+  .responsive-layout .main-content {
+    width: 70%;
+    margin-bottom: 0;
+  }
+
+  .responsive-layout .sidebar {
+    width: 25%;
+  }
+}
+
+@media (min-width: 1024px) {
+  .magazine-layout .main-content {
+    width: 70%;
+  }
+
+  .magazine-layout .sidebar {
+    width: 25%;
+  }
+
+  .responsive-layout .main-content {
+    width: 75%;
+  }
+
+  .responsive-layout .sidebar {
+    width: 20%;
+  }
+}

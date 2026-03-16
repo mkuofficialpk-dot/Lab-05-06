@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Responsive Admin Dashboard</title>
+    <link rel="stylesheet" href="../styles/base.css" />
+    <link rel="stylesheet" href="../styles/responsive.css" />
+  </head>
+  <body>
+    <!-- Hidden checkbox for CSS-only toggle -->
+    <input type="checkbox" id="nav-toggle" class="nav-toggle-checkbox" />
+
+    <!-- Mobile menu overlay -->
+    <div class="mobile-overlay"></div>
+
+    <!-- Hamburger menu button - label for checkbox -->
+    <label for="nav-toggle" class="hamburger-toggle">☰</label>
+
+    <div class="dashboard-container">
+      <aside class="dashboard-sidebar">
+        <div class="sidebar-header">
+          <h2>Dashboard</h2>
+          <!-- Close button - label for checkbox -->
+          <label for="nav-toggle" class="sidebar-close">✕</label>
+        </div>
+        <nav class="sidebar-nav">
+          <ul>
+            <li class="active">
+              <a href="#"><span>📊</span> Overview</a>
+            </li>
+            <li>
+              <a href="#"><span>👥</span> Users</a>
+            </li>
+            <li>
+              <a href="#"><span>📈</span> Analytics</a>
+            </li>
+            <li>
+              <a href="#"><span>⚙️</span> Settings</a>
+            </li>
+            <li>
+              <a href="#"><span>📧</span> Messages</a>
+            </li>
+            <li>
+              <a href="#"><span>📁</span> Files</a>
+            </li>
+          </ul>
+        </nav>
+      </aside>
+
+      <main class="dashboard-main">
+        <header class="dashboard-header">
+          <h1>Admin Dashboard</h1>
+          <div class="header-actions">
+            <input type="search" placeholder="Search..." class="search-input" />
+            <button class="notification-btn">🔔</button>
+            <div class="user-profile">
+              <img
+                src="https://via.placeholder.com/40x40/007bff/ffffff?text=U"
+                alt="User"
+                class="user-avatar"
+              />
+              <span>Admin User</span>
+            </div>
+          </div>
+        </header>
+
+        <div class="dashboard-content">
+          <section class="stats-section">
+            <h2>Key Metrics</h2>
+            <div class="stats-grid">
+              <div class="stat-card">
+                <div class="stat-icon">👥</div>
+                <div class="stat-content">
+                  <h3>1,234</h3>
+                  <p>Total Users</p>
+                  <span class="stat-change positive">+12%</span>
+                </div>
+              </div>
+              <div class="stat-card">
+                <div class="stat-icon">💰</div>
+                <div class="stat-content">
+                  <h3>$45,678</h3>
+                  <p>Revenue</p>
+                  <span class="stat-change positive">+8%</span>
+                </div>
+              </div>
+              <div class="stat-card">
+                <div class="stat-icon">📊</div>
+                <div class="stat-content">
+                  <h3>89%</h3>
+                  <p>Conversion</p>
+                  <span class="stat-change negative">-2%</span>
+                </div>
+              </div>
+              <div class="stat-card">
+                <div class="stat-icon">⭐</div>
+                <div class="stat-content">
+                  <h3>4.8</h3>
+                  <p>Avg Rating</p>
+                  <span class="stat-change positive">+0.1</span>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="charts-section">
+            <div class="chart-container">
+              <h3>Revenue Chart</h3>
+              <div class="chart-placeholder">
+                <p>Chart would go here</p>
+                <div class="mock-chart">
+                  <div class="chart-bar" style="height: 60%"></div>
+                  <div class="chart-bar" style="height: 80%"></div>
+                  <div class="chart-bar" style="height: 40%"></div>
+                  <div class="chart-bar" style="height: 90%"></div>
+                  <div class="chart-bar" style="height: 70%"></div>
+                  <div class="chart-bar" style="height: 85%"></div>
+                </div>
+              </div>
+            </div>
+            <div class="chart-container">
+              <h3>User Activity</h3>
+              <div class="chart-placeholder">
+                <p>Activity chart</p>
+                <div class="activity-list">
+                  <div class="activity-item">
+                    <div class="activity-dot online"></div>
+                    <span>User login</span>
+                    <small>2 min ago</small>
+                  </div>
+                  <div class="activity-item">
+                    <div class="activity-dot offline"></div>
+                    <span>System backup</span>
+                    <small>15 min ago</small>
+                  </div>
+                  <div class="activity-item">
+                    <div class="activity-dot online"></div>
+                    <span>New registration</span>
+                    <small>1 hour ago</small>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="data-section">
+            <h2>Recent Data</h2>
+            <div class="data-table-container">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>ID</th>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Status</th>
+                    <th>Actions</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>001</td>
+                    <td>John Doe</td>
+                    <td>john@example.com</td>
+                    <td><span class="status active">Active</span></td>
+                    <td><button class="action-btn">Edit</button></td>
+                  </tr>
+                  <tr>
+                    <td>002</td>
+                    <td>Jane Smith</td>
+                    <td>jane@example.com</td>
+                    <td><span class="status inactive">Inactive</span></td>
+                    <td><button class="action-btn">Edit</button></td>
+                  </tr>
+                  <tr>
+                    <td>003</td>
+                    <td>Bob Johnson</td>
+                    <td>bob@example.com</td>
+                    <td><span class="status active">Active</span></td>
+                    <td><button class="action-btn">Edit</button></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Holy Grail Layout Comparison</title>
+    <link rel="stylesheet" href="../styles/base.css" />
+    <link rel="stylesheet" href="../styles/responsive.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Holy Grail Layout Comparison</h1>
+      <nav>
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="magazine-float.html">Magazine</a></li>
+          <li><a href="dashboard-grid.html">Dashboard</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section>
+        <h2>Holy Grail Layout: Three Approaches</h2>
+        <p>
+          The Holy Grail layout consists of a header, footer, and three columns:
+          navigation, main content, and sidebar. Below are three implementations
+          using different CSS techniques.
+        </p>
+      </section>
+
+      <section class="layout-comparison">
+        <h2>1. Float-Based Holy Grail</h2>
+        <div class="holy-grail-floats">
+          <header class="hg-header">Header</header>
+          <nav class="hg-nav">Navigation</nav>
+          <main class="hg-main">Main Content Area</main>
+          <aside class="hg-sidebar">Sidebar</aside>
+          <footer class="hg-footer">Footer</footer>
+        </div>
+        <div class="comparison-notes">
+          <h3>Float Approach Notes:</h3>
+          <ul>
+            <li>Uses float: left/right for columns</li>
+            <li>Requires clearing floats</li>
+            <li>Fixed width columns</li>
+            <li>Less flexible for responsive design</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="layout-comparison">
+        <h2>2. Flexbox Holy Grail</h2>
+        <div class="holy-grail-flexbox">
+          <header class="hg-header">Header</header>
+          <div class="hg-body">
+            <nav class="hg-nav">Navigation</nav>
+            <main class="hg-main">Main Content Area</main>
+            <aside class="hg-sidebar">Sidebar</aside>
+          </div>
+          <footer class="hg-footer">Footer</footer>
+        </div>
+        <div class="comparison-notes">
+          <h3>Flexbox Approach Notes:</h3>
+          <ul>
+            <li>Uses flexbox for column layout</li>
+            <li>More flexible than floats</li>
+            <li>Better for responsive design</li>
+            <li>Source order can be controlled</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="layout-comparison">
+        <h2>3. CSS Grid Holy Grail</h2>
+        <div class="holy-grail-grid">
+          <header class="hg-header">Header</header>
+          <nav class="hg-nav">Navigation</nav>
+          <main class="hg-main">Main Content Area</main>
+          <aside class="hg-sidebar">Sidebar</aside>
+          <footer class="hg-footer">Footer</footer>
+        </div>
+        <div class="comparison-notes">
+          <h3>CSS Grid Approach Notes:</h3>
+          <ul>
+            <li>Uses CSS Grid for 2D layout</li>
+            <li>Most modern and powerful</li>
+            <li>Excellent for complex layouts</li>
+            <li>Great responsive capabilities</li>
+          </ul>
+        </div>
+      </section>
+
+      <section>
+        <h2>Comparison Summary</h2>
+        <div class="comparison-table">
+          <div class="comparison-row">
+            <div class="comparison-cell feature">Technique</div>
+            <div class="comparison-cell floats">Floats</div>
+            <div class="comparison-cell flexbox">Flexbox</div>
+            <div class="comparison-cell grid">CSS Grid</div>
+          </div>
+          <div class="comparison-row">
+            <div class="comparison-cell feature">Browser Support</div>
+            <div class="comparison-cell floats">Excellent</div>
+            <div class="comparison-cell flexbox">Good</div>
+            <div class="comparison-cell grid">Good</div>
+          </div>
+          <div class="comparison-row">
+            <div class="comparison-cell feature">Responsive</div>
+            <div class="comparison-cell floats">Difficult</div>
+            <div class="comparison-cell flexbox">Easy</div>
+            <div class="comparison-cell grid">Very Easy</div>
+          </div>
+          <div class="comparison-row">
+            <div class="comparison-cell feature">Complexity</div>
+            <div class="comparison-cell floats">Medium</div>
+            <div class="comparison-cell flexbox">Low</div>
+            <div class="comparison-cell grid">Low</div>
+          </div>
+          <div class="comparison-row">
+            <div class="comparison-cell feature">Use Case</div>
+            <div class="comparison-cell floats">Legacy support</div>
+            <div class="comparison-cell flexbox">1D layouts</div>
+            <div class="comparison-cell grid">2D layouts</div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 Holy Grail Layout Comparison</p>
+    </footer>
+  </body>
+</html>

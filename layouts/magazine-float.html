@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Magazine Layout - Float-based</title>
+    <link rel="stylesheet" href="../styles/base.css" />
+    <link rel="stylesheet" href="../styles/responsive.css" />
+    <link rel="stylesheet" href="../styles/magazine.css" />
+  </head>
+  <body>
+    <div class="magazine-container">
+      <!-- Header -->
+      <header class="magazine-header">
+        <div class="header-content">
+          <h1>Tech Magazine</h1>
+          <nav class="magazine-nav">
+            <ul>
+              <li><a href="#home">Home</a></li>
+              <li><a href="#news">News</a></li>
+              <li><a href="#reviews">Reviews</a></li>
+              <li><a href="#features">Features</a></li>
+            </ul>
+          </nav>
+        </div>
+      </header>
+
+      <!-- Main Content -->
+      <main class="magazine-main">
+        <!-- Featured Article -->
+        <section class="featured-article">
+          <div class="featured-image">
+            <img
+              src="https://via.placeholder.com/800x400/4A90E2/FFFFFF?text=Featured+Article"
+              alt="Featured Article"
+            />
+          </div>
+          <div class="featured-content">
+            <h2>The Future of Web Development</h2>
+            <p class="article-meta">By John Doe • March 15, 2024</p>
+            <p>
+              Explore the latest trends and technologies shaping the future of
+              web development. From AI-powered tools to new frameworks, discover
+              what's coming next in the ever-evolving world of web technologies.
+            </p>
+            <a href="#" class="read-more">Read Full Article</a>
+          </div>
+        </section>
+
+        <!-- Article Grid -->
+        <section class="article-grid">
+          <article class="article-card">
+            <img
+              src="https://via.placeholder.com/400x250/50C878/FFFFFF?text=Article+1"
+              alt="Article 1"
+            />
+            <h3>CSS Grid vs Flexbox: When to Use What</h3>
+            <p>
+              Understanding the differences between CSS Grid and Flexbox layout
+              systems and when to choose each approach.
+            </p>
+            <a href="#" class="article-link">Read More</a>
+          </article>
+
+          <article class="article-card">
+            <img
+              src="https://via.placeholder.com/400x250/FF6B6B/FFFFFF?text=Article+2"
+              alt="Article 2"
+            />
+            <h3>Building Responsive Web Applications</h3>
+            <p>
+              Best practices for creating responsive web applications that work
+              seamlessly across all devices.
+            </p>
+            <a href="#" class="article-link">Read More</a>
+          </article>
+
+          <article class="article-card">
+            <img
+              src="https://via.placeholder.com/400x250/9B59B6/FFFFFF?text=Article+3"
+              alt="Article 3"
+            />
+            <h3>JavaScript Frameworks Comparison</h3>
+            <p>
+              A comprehensive comparison of popular JavaScript frameworks and
+              their use cases in modern web development.
+            </p>
+            <a href="#" class="article-link">Read More</a>
+          </article>
+        </section>
+
+        <!-- Sidebar -->
+        <aside class="magazine-sidebar">
+          <!-- Popular Posts -->
+          <div class="sidebar-widget">
+            <h3>Popular Posts</h3>
+            <ul class="popular-posts">
+              <li>
+                <img
+                  src="https://via.placeholder.com/80x60/3498DB/FFFFFF?text=1"
+                  alt="Post 1"
+                />
+                <div class="post-info">
+                  <h4>Understanding Async/Await</h4>
+                  <span>2.3k views</span>
+                </div>
+              </li>
+              <li>
+                <img
+                  src="https://via.placeholder.com/80x60/E74C3C/FFFFFF?text=2"
+                  alt="Post 2"
+                />
+                <div class="post-info">
+                  <h4>React Best Practices</h4>
+                  <span>1.8k views</span>
+                </div>
+              </li>
+              <li>
+                <img
+                  src="https://via.placeholder.com/80x60/2ECC71/FFFFFF?text=3"
+                  alt="Post 3"
+                />
+                <div class="post-info">
+                  <h4>Node.js Performance Tips</h4>
+                  <span>1.5k views</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Newsletter Signup -->
+          <div class="sidebar-widget">
+            <h3>Subscribe to Newsletter</h3>
+            <p>
+              Get the latest articles and tutorials delivered to your inbox.
+            </p>
+            <form class="newsletter-form">
+              <input type="email" placeholder="Enter your email" required />
+              <button type="submit">Subscribe</button>
+            </form>
+          </div>
+
+          <!-- Categories -->
+          <div class="sidebar-widget">
+            <h3>Categories</h3>
+            <ul class="category-list">
+              <li><a href="#">Web Development</a></li>
+              <li><a href="#">JavaScript</a></li>
+              <li><a href="#">CSS</a></li>
+              <li><a href="#">React</a></li>
+              <li><a href="#">Node.js</a></li>
+              <li><a href="#">Tools & Resources</a></li>
+            </ul>
+          </div>
+        </aside>
+      </main>
+
+      <!-- Footer -->
+      <footer class="magazine-footer">
+        <div class="footer-content">
+          <div class="footer-section">
+            <h4>About Tech Magazine</h4>
+            <p>
+              Your go-to source for web development news, tutorials, and
+              insights.
+            </p>
+          </div>
+          <div class="footer-section">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="#">About Us</a></li>
+              <li><a href="#">Contact</a></li>
+              <li><a href="#">Privacy Policy</a></li>
+              <li><a href="#">Terms of Service</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h4>Follow Us</h4>
+            <div class="social-links">
+              <a href="#" aria-label="Twitter">🐦</a>
+              <a href="#" aria-label="LinkedIn">💼</a>
+              <a href="#" aria-label="GitHub">💻</a>
+              <a href="#" aria-label="YouTube">📺</a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2024 Tech Magazine. All rights reserved.</p>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>

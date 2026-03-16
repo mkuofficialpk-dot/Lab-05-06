@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Media Query Exercises</title>
+    <link rel="stylesheet" href="../styles/base.css" />
+    <link rel="stylesheet" href="../styles/responsive.css" />
+    <link rel="stylesheet" href="../styles/media-queries.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Media Query Exercises</h1>
+      <nav>
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="display-exercises.html">Display</a></li>
+          <li><a href="float-exercises.html">Float</a></li>
+          <li><a href="position-exercises.html">Position</a></li>
+          <li><a href="flexbox-exercises.html">Flexbox</a></li>
+          <li><a href="grid-exercises.html">Grid</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section>
+        <h2>Media Query Responsive Design Exercises</h2>
+        <p>
+          Practice creating responsive layouts using media queries. Resize your
+          browser window to see the changes.
+        </p>
+      </section>
+
+      <section class="exercise-section">
+        <h3>Exercise 1: Basic Breakpoints</h3>
+        <div class="media-query-demo">
+          <div class="responsive-box">Mobile First</div>
+          <div class="responsive-box">Tablet</div>
+          <div class="responsive-box">Desktop</div>
+        </div>
+        <div class="code-example">
+          <h4>CSS Code:</h4>
+          <pre><code>/* Mobile first */
+.responsive-box {
+    width: 100%;
+    margin-bottom: 1rem;
+}
+
+/* Tablet */
+@media (min-width: 768px) {
+    .responsive-box {
+        width: 48%;
+        display: inline-block;
+        margin-right: 2%;
+    }
+}
+
+/* Desktop */
+@media (min-width: 1024px) {
+    .responsive-box {
+        width: 30%;
+    }
+}</code></pre>
+        </div>
+      </section>
+
+      <section class="exercise-section">
+        <h3>Exercise 2: Orientation Queries</h3>
+        <div class="orientation-demo">
+          <div class="orientation-box portrait">Portrait Mode</div>
+          <div class="orientation-box landscape">Landscape Mode</div>
+        </div>
+        <div class="code-example">
+          <h4>CSS Code:</h4>
+          <pre><code>@media (orientation: portrait) {
+    .orientation-box.portrait {
+        background-color: var(--success-color);
+    }
+}
+
+@media (orientation: landscape) {
+    .orientation-box.landscape {
+        background-color: var(--info-color);
+    }
+}</code></pre>
+        </div>
+      </section>
+
+      <section class="exercise-section">
+        <h3>Exercise 3: Range Queries</h3>
+        <div class="range-demo">
+          <div class="range-box small">Small screens</div>
+          <div class="range-box medium">Medium screens</div>
+          <div class="range-box large">Large screens</div>
+        </div>
+        <div class="code-example">
+          <h4>CSS Code:</h4>
+          <pre><code>/* Small screens (up to 767px) */
+@media (max-width: 767px) {
+    .range-box.small {
+        background-color: var(--warning-color);
+    }
+}
+
+/* Medium screens (768px to 1023px) */
+@media (min-width: 768px) and (max-width: 1023px) {
+    .range-box.medium {
+        background-color: var(--success-color);
+    }
+}
+
+/* Large screens (1024px+) */
+@media (min-width: 1024px) {
+    .range-box.large {
+        background-color: var(--info-color);
+    }
+}</code></pre>
+        </div>
+      </section>
+
+      <section class="exercise-section">
+        <h3>Exercise 4: Print Styles</h3>
+        <div class="print-demo">
+          <h4>This content will be hidden when printing</h4>
+          <p>This paragraph will be visible in print.</p>
+          <button class="print-btn">Print This Page</button>
+        </div>
+        <div class="code-example">
+          <h4>CSS Code:</h4>
+          <pre><code>@media print {
+    .print-btn {
+        display: none;
+    }
+
+    h4 {
+        color: black;
+        page-break-after: avoid;
+    }
+}</code></pre>
+        </div>
+      </section>
+
+      <section class="exercise-section">
+        <h3>Exercise 5: Accessibility Media Queries</h3>
+        <div class="accessibility-demo">
+          <div class="prefers-color-scheme">
+            <p>Color scheme preference detected</p>
+          </div>
+          <div class="prefers-reduced-motion">
+            <p>Motion preference detected</p>
+          </div>
+          <div class="prefers-contrast">
+            <p>Contrast preference detected</p>
+          </div>
+        </div>
+        <div class="code-example">
+          <h4>CSS Code:</h4>
+          <pre><code>@media (prefers-color-scheme: dark) {
+    .prefers-color-scheme {
+        background-color: var(--dark-color);
+        color: var(--white);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .prefers-reduced-motion {
+        animation: none;
+    }
+}
+
+@media (prefers-contrast: high) {
+    .prefers-contrast {
+        border: 2px solid var(--dark-color);
+    }
+}</code></pre>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 Media Query Exercises</p>
+    </footer>
+  </body>
+</html>

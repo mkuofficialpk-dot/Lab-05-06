@@ -1,0 +1,247 @@
+/* Media Queries - Breakpoints and Accessibility */
+
+/* Breakpoint Variables */
+:root {
+  --breakpoint-sm: 768px;
+  --breakpoint-md: 1024px;
+  --breakpoint-lg: 1200px;
+  --breakpoint-xl: 1400px;
+}
+
+/* Common Breakpoints */
+@media (min-width: 768px) {
+  /* Small devices (tablets, 768px and up) */
+}
+
+@media (min-width: 1024px) {
+  /* Medium devices (desktops, 1024px and up) */
+  /* Dashboard sidebar always visible on desktop */
+  .dashboard-sidebar {
+    display: block !important;
+    position: static !important;
+    transform: none !important;
+  }
+
+  /* Hide toggle buttons on desktop */
+  .hamburger-toggle,
+  .sidebar-close {
+    display: none !important;
+  }
+
+  /* Reset dashboard container to show sidebar */
+  .dashboard-container {
+    grid-template-columns: 250px 1fr !important;
+  }
+
+  /* Hide overlay on desktop */
+  .mobile-overlay {
+    display: none !important;
+  }
+}
+
+@media (min-width: 1200px) {
+  /* Large devices (large desktops, 1200px and up) */
+}
+
+@media (min-width: 1400px) {
+  /* Extra large devices (larger desktops, 1400px and up) */
+}
+
+/* Dark Mode Support */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --primary-color: #4dabf7;
+    --primary-hover: #339af0;
+    --secondary-color: #868e96;
+    --success-color: #51cf66;
+    --danger-color: #ff6b6b;
+    --warning-color: #ffd43b;
+    --info-color: #74c0fc;
+    --light-color: #495057;
+    --dark-color: #f8f9fa;
+    --white: #212529;
+    --gray-100: #343a40;
+    --gray-200: #495057;
+    --gray-300: #6c757d;
+    --gray-400: #868e96;
+    --gray-500: #adb5bd;
+    --gray-600: #ced4da;
+    --gray-700: #dee2e6;
+    --gray-800: #f1f3f4;
+    --gray-900: #f8f9fa;
+    --black: #ffffff;
+  }
+
+  body {
+    background-color: var(--gray-900);
+    color: var(--gray-100);
+  }
+
+  header {
+    background-color: var(--gray-800);
+  }
+
+  article {
+    background-color: var(--gray-800);
+    color: var(--gray-100);
+  }
+
+  article h3 {
+    color: var(--gray-200);
+  }
+
+  article p {
+    color: var(--gray-400);
+  }
+
+  footer {
+    background-color: var(--gray-700);
+    color: var(--gray-200);
+  }
+}
+
+/* Reduced Motion Support */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .article:hover {
+    transform: none;
+  }
+}
+
+/* High Contrast Mode Support */
+@media (prefers-contrast: high) {
+  :root {
+    --border-color: #000000;
+    --box-shadow: none;
+  }
+
+  body {
+    background-color: #ffffff;
+    color: #000000;
+  }
+
+  header {
+    background-color: #ffffff;
+    border-bottom: 2px solid #000000;
+    box-shadow: none;
+  }
+
+  article {
+    background-color: #ffffff;
+    border: 2px solid #000000;
+    box-shadow: none;
+  }
+
+  article a {
+    background-color: #000000;
+    color: #ffffff;
+    border: 2px solid #000000;
+  }
+
+  article a:hover {
+    background-color: #ffffff;
+    color: #000000;
+  }
+
+  footer {
+    background-color: #000000;
+    color: #ffffff;
+    border-top: 2px solid #ffffff;
+  }
+}
+
+/* Print Styles */
+@media print {
+  *,
+  *::before,
+  *::after {
+    background: transparent !important;
+    color: #000 !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+  }
+
+  a,
+  a:visited {
+    text-decoration: underline;
+  }
+
+  header,
+  nav,
+  footer {
+    display: none;
+  }
+
+  main {
+    max-width: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  section {
+    page-break-inside: avoid;
+  }
+
+  article {
+    break-inside: avoid;
+    border: 1px solid #000;
+    margin-bottom: 1rem;
+    padding: 1rem;
+    box-shadow: none;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    page-break-after: avoid;
+  }
+
+  img {
+    max-width: 100% !important;
+    page-break-inside: avoid;
+  }
+
+  @page {
+    margin: 0.5in;
+  }
+}
+
+/* Orientation Support */
+@media (orientation: landscape) {
+  /* Landscape specific styles */
+}
+
+@media (orientation: portrait) {
+  /* Portrait specific styles */
+}
+
+/* Touch Device Support */
+@media (hover: none) and (pointer: coarse) {
+  /* Touch device styles */
+  article a {
+    padding: 0.75rem 1.5rem;
+    min-height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+}
+
+/* Pointer Device Support */
+@media (hover: hover) and (pointer: fine) {
+  /* Mouse device styles */
+  article a {
+    cursor: pointer;
+  }
+}

@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Responsive Design Demo</title>
+    <link rel="stylesheet" href="../styles/base.css" />
+    <link rel="stylesheet" href="../styles/responsive.css" />
+  </head>
+  <body>
+    <div class="breakpoint-indicator">
+      <span id="current-breakpoint">Mobile</span>
+    </div>
+
+    <header>
+      <h1>Responsive Design Demo</h1>
+      <nav>
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="holy-grail-comparison.html">Holy Grail</a></li>
+          <li><a href="dashboard-grid.html">Dashboard</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section>
+        <h2>Breakpoint Indicators</h2>
+        <p>
+          Resize your browser window or view on different devices to see how the
+          layout and typography change at different breakpoints.
+        </p>
+        <div class="breakpoint-info">
+          <div class="breakpoint-card">
+            <h3>Mobile (< 768px)</h3>
+            <p>Single column layout, hamburger menu, touch-friendly sizing</p>
+          </div>
+          <div class="breakpoint-card">
+            <h3>Tablet (768px - 1024px)</h3>
+            <p>
+              Two-column layouts, expanded navigation, medium-sized elements
+            </p>
+          </div>
+          <div class="breakpoint-card">
+            <h3>Desktop (1024px - 1200px)</h3>
+            <p>Multi-column layouts, full navigation, standard sizing</p>
+          </div>
+          <div class="breakpoint-card">
+            <h3>Large Desktop (1200px+)</h3>
+            <p>Wide layouts, enhanced spacing, large typography</p>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2>Layout Changes</h2>
+        <div class="responsive-layout-demo">
+          <div class="demo-item">Item 1</div>
+          <div class="demo-item">Item 2</div>
+          <div class="demo-item">Item 3</div>
+          <div class="demo-item">Item 4</div>
+          <div class="demo-item">Item 5</div>
+          <div class="demo-item">Item 6</div>
+        </div>
+      </section>
+
+      <section>
+        <h2>Typography Scaling</h2>
+        <div class="typography-demo">
+          <h1>Heading 1 - Responsive Size</h1>
+          <h2>Heading 2 - Responsive Size</h2>
+          <h3>Heading 3 - Responsive Size</h3>
+          <h4>Heading 4 - Responsive Size</h4>
+          <p>
+            This is a paragraph with responsive font sizing. The text scales
+            appropriately for different screen sizes to maintain readability.
+          </p>
+          <p class="large-text">
+            This paragraph has larger text that also scales responsively.
+          </p>
+          <blockquote>
+            "This is a blockquote that demonstrates responsive typography in
+            action. The font size and line height adjust based on the viewport
+            size."
+          </blockquote>
+        </div>
+      </section>
+
+      <section>
+        <h2>Interactive Elements</h2>
+        <div class="interactive-demo">
+          <button class="responsive-btn">Responsive Button</button>
+          <input
+            type="text"
+            placeholder="Responsive input field"
+            class="responsive-input"
+          />
+          <div class="responsive-card">
+            <h3>Responsive Card</h3>
+            <p>This card changes its layout and sizing based on screen size.</p>
+            <button class="card-btn">Action Button</button>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2>Media Query Examples</h2>
+        <div class="media-query-examples">
+          <div class="example-item">
+            <h3>Min-Width Queries</h3>
+            <code>@media (min-width: 768px) { ... }</code>
+            <p>Applies styles when viewport is 768px or wider</p>
+          </div>
+          <div class="example-item">
+            <h3>Max-Width Queries</h3>
+            <code>@media (max-width: 767px) { ... }</code>
+            <p>Applies styles when viewport is 767px or narrower</p>
+          </div>
+          <div class="example-item">
+            <h3>Range Queries</h3>
+            <code
+              >@media (min-width: 768px) and (max-width: 1023px) { ... }</code
+            >
+            <p>Applies styles within a specific range</p>
+          </div>
+          <div class="example-item">
+            <h3>Orientation Queries</h3>
+            <code>@media (orientation: landscape) { ... }</code>
+            <p>Applies styles based on device orientation</p>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2>Current Viewport Info</h2>
+        <div class="viewport-info">
+          <div class="info-item">
+            <strong>Width:</strong> <span id="viewport-width">0</span>px
+          </div>
+          <div class="info-item">
+            <strong>Height:</strong> <span id="viewport-height">0</span>px
+          </div>
+          <div class="info-item">
+            <strong>Breakpoint:</strong>
+            <span id="current-breakpoint-info">Mobile</span>
+          </div>
+          <div class="info-item">
+            <strong>Orientation:</strong> <span id="orientation">portrait</span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 Responsive Design Demo</p>
+    </footer>
+  </body>
+</html>

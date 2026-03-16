@@ -1,0 +1,111 @@
+/* Display Property Exercises */
+
+/* Block vs Inline vs Inline-Block */
+.display-examples {
+  margin: 2rem 0;
+}
+
+.block-element {
+  display: block;
+  background-color: var(--primary-color);
+  color: var(--white);
+  padding: 1rem;
+  margin: 0.5rem 0;
+  border-radius: var(--border-radius);
+}
+
+.inline-element {
+  display: inline;
+  background-color: var(--success-color);
+  color: var(--white);
+  padding: 0.5rem 1rem;
+  margin: 0.5rem;
+  border-radius: var(--border-radius);
+}
+
+.inline-block-element {
+  display: inline-block;
+  background-color: var(--warning-color);
+  color: var(--dark-color);
+  padding: 1rem;
+  margin: 0.5rem;
+  border-radius: var(--border-radius);
+  width: 150px;
+  vertical-align: top;
+}
+
+/* Table Display Without Table Markup */
+.table-container {
+  display: table;
+  width: 100%;
+  border-collapse: collapse;
+  margin: 2rem 0;
+  border: var(--border-width) solid var(--border-color);
+}
+
+.table-row {
+  display: table-row;
+}
+
+.table-cell {
+  display: table-cell;
+  padding: 1rem;
+  border: var(--border-width) solid var(--border-color);
+  text-align: center;
+}
+
+.table-row:first-child .table-cell {
+  background-color: var(--gray-200);
+  font-weight: bold;
+}
+
+/* Responsive Display Changes */
+.responsive-display {
+  margin: 2rem 0;
+}
+
+.responsive-item {
+  display: block;
+  background-color: var(--info-color);
+  color: var(--white);
+  padding: 1rem;
+  margin: 0.5rem 0;
+  border-radius: var(--border-radius);
+}
+
+/* Hidden Elements */
+.visibility-demo {
+  margin: 2rem 0;
+}
+
+.hidden-element {
+  display: none;
+}
+
+.invisible-element {
+  visibility: hidden;
+}
+
+.visibility-demo button {
+  background-color: var(--primary-color);
+  color: var(--white);
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: var(--border-radius);
+  cursor: pointer;
+  margin-top: 1rem;
+}
+
+.visibility-demo button:hover {
+  background-color: var(--primary-hover);
+}
+
+/* Responsive adjustments */
+@media (min-width: 768px) {
+  .responsive-item {
+    display: inline-block;
+    width: calc(33.333% - 1rem);
+    margin: 0.5rem;
+    vertical-align: top;
+  }
+}

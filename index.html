@@ -1,0 +1,452 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSS Layouts and Responsive Design Lab</title>
+    <link rel="stylesheet" href="styles/base.css" />
+    <link rel="stylesheet" href="styles/responsive.css" />
+    <link rel="stylesheet" href="styles/utilities.css" />
+    <style>
+      .hero {
+        background: linear-gradient(
+          135deg,
+          var(--primary-color),
+          var(--secondary-color)
+        );
+        color: var(--white);
+        padding: 4rem 2rem;
+        text-align: center;
+        margin-bottom: 3rem;
+      }
+
+      .hero h1 {
+        font-size: 3rem;
+        margin-bottom: 1rem;
+      }
+
+      .hero p {
+        font-size: 1.2rem;
+        margin-bottom: 2rem;
+        max-width: 600px;
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .cta-button {
+        display: inline-block;
+        background-color: var(--white);
+        color: var(--primary-color);
+        padding: 1rem 2rem;
+        border-radius: var(--border-radius);
+        text-decoration: none;
+        font-weight: bold;
+        transition: transform 0.3s;
+      }
+
+      .cta-button:hover {
+        transform: translateY(-2px);
+      }
+
+      .stats {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 2rem;
+        margin-bottom: 3rem;
+        text-align: center;
+      }
+
+      .stat-item {
+        background-color: var(--white);
+        padding: 2rem;
+        border-radius: var(--border-radius);
+        box-shadow: var(--box-shadow);
+      }
+
+      .stat-number {
+        font-size: 2.5rem;
+        font-weight: bold;
+        color: var(--primary-color);
+        margin-bottom: 0.5rem;
+      }
+
+      .layout-grid,
+      .exercise-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 2rem;
+        margin-bottom: 3rem;
+      }
+
+      .layout-card,
+      .exercise-card {
+        background-color: var(--white);
+        border-radius: var(--border-radius);
+        box-shadow: var(--box-shadow);
+        overflow: hidden;
+        transition:
+          transform 0.3s,
+          box-shadow 0.3s;
+      }
+
+      .layout-card:hover,
+      .exercise-card:hover {
+        transform: translateY(-5px);
+        box-shadow: var(--box-shadow-lg);
+      }
+
+      .card-image {
+        height: 150px;
+        background: linear-gradient(
+          45deg,
+          var(--primary-color),
+          var(--secondary-color)
+        );
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: var(--white);
+        font-size: 3rem;
+      }
+
+      .card-content {
+        padding: 1.5rem;
+      }
+
+      .card-content h3 {
+        color: var(--primary-color);
+        margin-bottom: 0.5rem;
+      }
+
+      .card-content p {
+        color: var(--gray-600);
+        margin-bottom: 1rem;
+        line-height: 1.5;
+      }
+
+      .card-link {
+        display: inline-block;
+        background-color: var(--primary-color);
+        color: var(--white);
+        padding: 0.75rem 1.5rem;
+        border-radius: var(--border-radius);
+        text-decoration: none;
+        font-weight: bold;
+        transition: background-color 0.3s;
+      }
+
+      .card-link:hover {
+        background-color: var(--primary-hover);
+      }
+
+      .features {
+        background-color: var(--gray-100);
+        padding: 4rem 2rem;
+        text-align: center;
+      }
+
+      .features h2 {
+        color: var(--dark-color);
+        margin-bottom: 2rem;
+      }
+
+      .features-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 2rem;
+        max-width: 1000px;
+        margin: 0 auto;
+      }
+
+      .feature-item {
+        background-color: var(--white);
+        padding: 2rem;
+        border-radius: var(--border-radius);
+        box-shadow: var(--box-shadow);
+      }
+
+      .feature-icon {
+        font-size: 3rem;
+        margin-bottom: 1rem;
+      }
+
+      .feature-item h3 {
+        color: var(--primary-color);
+        margin-bottom: 1rem;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>CSS Layouts and Responsive Design Lab</h1>
+      <nav>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#layouts">Layouts</a></li>
+          <li><a href="#exercises">Exercises</a></li>
+          <li><a href="#features">Features</a></li>
+          <li><a href="README.md">README</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section id="home" class="hero">
+        <h1>Master CSS Layouts</h1>
+        <p>
+          Comprehensive guide to modern CSS layout techniques including Grid,
+          Flexbox, and responsive design principles. Built with mobile-first
+          approach using vanilla CSS3.
+        </p>
+        <a href="#layouts" class="cta-button">Explore Layouts</a>
+      </section>
+
+      <section class="stats">
+        <div class="stat-item">
+          <div class="stat-number">10</div>
+          <h3>Layout Demos</h3>
+          <p>Complete examples of different layout techniques</p>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">6</div>
+          <h3>Exercise Sets</h3>
+          <p>Interactive exercises to practice CSS skills</p>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">100%</div>
+          <h3>Responsive</h3>
+          <p>Mobile-first design for all screen sizes</p>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">5</div>
+          <h3>CSS Techniques</h3>
+          <p>Grid, Flexbox, Floats, Positioning, Media Queries</p>
+        </div>
+      </section>
+
+      <section id="layouts">
+        <h2>CSS Layout Demonstrations</h2>
+        <p>
+          Explore complete layout implementations using different CSS techniques
+        </p>
+        <div class="layout-grid">
+          <article class="layout-card">
+            <div class="card-image">📖</div>
+            <div class="card-content">
+              <h3>Magazine Layout (Float)</h3>
+              <p>
+                Demonstrates traditional float-based layouts for magazine-style
+                designs with sidebar and main content areas.
+              </p>
+              <a href="layouts/magazine-float.html" class="card-link"
+                >View Demo</a
+              >
+            </div>
+          </article>
+          <article class="layout-card">
+            <div class="card-image">🏛️</div>
+            <div class="card-content">
+              <h3>Holy Grail Comparison</h3>
+              <p>
+                Compares three approaches to the classic Holy Grail layout:
+                Floats, Flexbox, and CSS Grid.
+              </p>
+              <a href="layouts/holy-grail-comparison.html" class="card-link"
+                >View Demo</a
+              >
+            </div>
+          </article>
+          <article class="layout-card">
+            <div class="card-image">📊</div>
+            <div class="card-content">
+              <h3>Dashboard Grid</h3>
+              <p>
+                Modern admin dashboard combining CSS Grid structure with Flexbox
+                components and collapsible sidebar.
+              </p>
+              <a href="layouts/dashboard-grid.html" class="card-link"
+                >View Demo</a
+              >
+            </div>
+          </article>
+          <article class="layout-card">
+            <div class="card-image">🎨</div>
+            <div class="card-content">
+              <h3>Portfolio Mixed</h3>
+              <p>
+                Portfolio website combining Grid for page structure, Flexbox for
+                galleries, and positioning for decorative elements.
+              </p>
+              <a href="layouts/portfolio-mixed.html" class="card-link"
+                >View Demo</a
+              >
+            </div>
+          </article>
+          <article class="layout-card">
+            <div class="card-image">📱</div>
+            <div class="card-content">
+              <h3>Responsive Demo</h3>
+              <p>
+                Comprehensive responsive design demonstration with breakpoint
+                indicators and viewport information.
+              </p>
+              <a href="layouts/responsive-demo.html" class="card-link"
+                >View Demo</a
+              >
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="exercises">
+        <h2>CSS Layout Exercises</h2>
+        <p>
+          Interactive exercises to practice and master different CSS layout
+          techniques
+        </p>
+        <div class="exercise-grid">
+          <article class="exercise-card">
+            <div class="card-image">👁️</div>
+            <div class="card-content">
+              <h3>Display Properties</h3>
+              <p>
+                Practice with CSS display properties: block, inline,
+                inline-block, flex, grid, and modern values.
+              </p>
+              <a href="exercises/display-exercises.html" class="card-link"
+                >Start Exercise</a
+              >
+            </div>
+          </article>
+          <article class="exercise-card">
+            <div class="card-image">🏊</div>
+            <div class="card-content">
+              <h3>Float Layouts</h3>
+              <p>
+                Master float-based layouts, clearing techniques, and traditional
+                positioning methods.
+              </p>
+              <a href="exercises/float-exercises.html" class="card-link"
+                >Start Exercise</a
+              >
+            </div>
+          </article>
+          <article class="exercise-card">
+            <div class="card-image">📍</div>
+            <div class="card-content">
+              <h3>CSS Positioning</h3>
+              <p>
+                Learn CSS positioning techniques: static, relative, absolute,
+                fixed, and sticky positioning.
+              </p>
+              <a href="exercises/position-exercises.html" class="card-link"
+                >Start Exercise</a
+              >
+            </div>
+          </article>
+          <article class="exercise-card">
+            <div class="card-image">📦</div>
+            <div class="card-content">
+              <h3>Flexbox Layouts</h3>
+              <p>
+                Hands-on practice with CSS Flexbox for one-dimensional layouts
+                and component alignment.
+              </p>
+              <a href="exercises/flexbox-exercises.html" class="card-link"
+                >Start Exercise</a
+              >
+            </div>
+          </article>
+          <article class="exercise-card">
+            <div class="card-image">🔲</div>
+            <div class="card-content">
+              <h3>CSS Grid Layouts</h3>
+              <p>
+                CSS Grid layout challenges for two-dimensional page layouts and
+                complex grid systems.
+              </p>
+              <a href="exercises/grid-exercises.html" class="card-link"
+                >Start Exercise</a
+              >
+            </div>
+          </article>
+          <article class="exercise-card">
+            <div class="card-image">📐</div>
+            <div class="card-content">
+              <h3>Media Query Exercises</h3>
+              <p>
+                Responsive design with media queries, breakpoints, and adaptive
+                layout techniques.
+              </p>
+              <a href="exercises/media-query-exercises.html" class="card-link"
+                >Start Exercise</a
+              >
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="features" class="features">
+        <h2>Key Features</h2>
+        <div class="features-grid">
+          <div class="feature-item">
+            <div class="feature-icon">📱</div>
+            <h3>Mobile-First Design</h3>
+            <p>
+              All layouts start with mobile designs and progressively enhance
+              for larger screens using media queries.
+            </p>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">🎨</div>
+            <h3>Vanilla CSS3</h3>
+            <p>
+              No frameworks or preprocessors - pure CSS3 for all styling and
+              layout techniques.
+            </p>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">♿</div>
+            <h3>Accessibility</h3>
+            <p>
+              Includes accessibility features like prefers-color-scheme,
+              prefers-reduced-motion, and semantic HTML5.
+            </p>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">🔧</div>
+            <h3>Modern Techniques</h3>
+            <p>
+              Demonstrates CSS Grid, Flexbox, custom properties, and
+              contemporary layout patterns.
+            </p>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">📖</div>
+            <h3>Educational</h3>
+            <p>
+              Each example includes explanations, code samples, and best
+              practices for learning.
+            </p>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">🌐</div>
+            <h3>Cross-Browser</h3>
+            <p>
+              Compatible with modern browsers (Chrome 70+, Firefox 70+, Safari
+              12+, Edge 79+).
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>
+        &copy; 2026 CSS Layouts and Responsive Design Lab. Built with vanilla
+        CSS3.
+      </p>
+      <p><a href="README.md">View Documentation</a></p>
+    </footer>
+  </body>
+</html>
